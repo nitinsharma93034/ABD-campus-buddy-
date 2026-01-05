@@ -1,0 +1,8 @@
+{
+  "name": "Copy of ARB Campus Voice Assistant",
+  "description": "An interactive bilingual (Hindi/English) voice assistant for college students, providing support for academic issues, personal guidance, and local discovery of hostels, hotels, and college facilities using Gemini Live and Google Maps grounding.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
